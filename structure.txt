@@ -1,0 +1,228 @@
+Folder PATH listing for volume Apps
+Volume serial number is E676-A080
+D:.
+|   structure.txt
+|   
++---backend
+|   |   .env
+|   |   .env.dev
+|   |   .env.prod
+|   |   .env.uat
+|   |   package-lock.json
+|   |   package.json
+|   |   
+|   \---src
+|       |   server.js
+|       |   
+|       +---config
+|       +---controllers
+|       |   |   authController.js
+|       |   |   companyController.js
+|       |   |   dashboardController.js
+|       |   |   deliveryController.js
+|       |   |   goodsReceiptController.js
+|       |   |   inventoryController.js
+|       |   |   purchaseController.js
+|       |   |   salesController.js
+|       |   |   supplierController.js
+|       |   |   userController.js
+|       |   |   
+|       |   +---accounting
+|       |   |       accountController.js
+|       |   |       journalController.js
+|       |   |       reportController.js
+|       |   |       
+|       |   +---creditNote
+|       |   |       creditNoteController.js
+|       |   |       
+|       |   +---crm
+|       |   |       leadController.js
+|       |   |       opportunityController.js
+|       |   |       
+|       |   +---hr
+|       |   |       employeeController.js
+|       |   |       leaveRequestController.js
+|       |   |       leaveTypeController.js
+|       |   |       
+|       |   +---invoicing
+|       |   |       invoiceController.js
+|       |   |       
+|       |   \---manufacturing
+|       |           bomController.js
+|       |           workOrderController.js
+|       |           
+|       +---middleware
+|       |       auth.js
+|       |       errorHandler.js
+|       |       
+|       +---models
+|       |       Account.js
+|       |       Activity.js
+|       |       BOM.js
+|       |       CreditNote.js
+|       |       DeliveryNote.js
+|       |       Employee.js
+|       |       GoodsReceipt.js
+|       |       Invoice.js
+|       |       Item.js
+|       |       JournalEntry.js
+|       |       Lead.js
+|       |       LeaveBalance.js
+|       |       LeaveRequest.js
+|       |       LeaveType.js
+|       |       Opportunity.js
+|       |       Payment.js
+|       |       PurchaseOrder.js
+|       |       SalesOrder.js
+|       |       Supplier.js
+|       |       Tenant.js
+|       |       Transaction.js
+|       |       User.js
+|       |       WorkOrder.js
+|       |       
+|       +---modules
+|       |   \---dashboard
+|       |           dashboard.service.js
+|       |           
+|       +---routes
+|       |   |   authRoutes.js
+|       |   |   companyRoutes.js
+|       |   |   dashboardRoutes.js
+|       |   |   deliveryRoutes.js
+|       |   |   goodsReceiptRoutes.js
+|       |   |   inventoryRoutes.js
+|       |   |   purchaseRoutes.js
+|       |   |   salesRoutes.js
+|       |   |   supplierRoutes.js
+|       |   |   userRoutes.js
+|       |   |   
+|       |   +---accounting
+|       |   |       accountRoutes.js
+|       |   |       journalRoutes.js
+|       |   |       reportRoutes.js
+|       |   |       
+|       |   +---creditNote
+|       |   |       creditNoteRoutes.js
+|       |   |       
+|       |   +---crm
+|       |   |       leadRoutes.js
+|       |   |       opportunityRoutes.js
+|       |   |       
+|       |   +---hr
+|       |   |       employeeRoutes.js
+|       |   |       leaveRequestRoutes.js
+|       |   |       leaveTypeRoutes.js
+|       |   |       
+|       |   +---invoicing
+|       |   |       invoiceRoutes.js
+|       |   |       
+|       |   \---manufacturing
+|       |           bomRoutes.js
+|       |           workOrderRoutes.js
+|       |           
+|       +---services
+|       |       pdfService.js
+|       |       
+|       \---utils
+|               defaultAccounts.js
+|               
+\---frontend
+    |   .env
+    |   eslint.config.js
+    |   index.html
+    |   package-lock.json
+    |   package.json
+    |   README.md
+    |   tailwind.config.js
+    |   vite.config.js
+    |   
+    +---public
+    |       favicon.svg
+    |       icons.svg
+    |       
+    \---src
+        |   App.css
+        |   App.jsx
+        |   index.css
+        |   main.jsx
+        |   
+        +---assets
+        |       hero.png
+        |       react.svg
+        |       vite.svg
+        |       
+        +---components
+        |   |   Layout.jsx
+        |   |   
+        |   \---ui
+        |       |   Avatar.jsx
+        |       |   Breadcrumb.jsx
+        |       |   Button.jsx
+        |       |   Card.jsx
+        |       |   Input.jsx
+        |       |   
+        |       \---skeletons
+        |               CardSkeleton.jsx
+        |               ChartSkeleton.jsx
+        |               RecentSalesSkeleton.jsx
+        |               StatsCardSkeleton.jsx
+        |               TableRowSkeleton.jsx
+        |               
+        +---config
+        |       toast.js
+        |       
+        +---context
+        |       AuthContext.jsx
+        |       ThemeContext.jsx
+        |       
+        +---lib
+        |       utils.js
+        |       
+        +---pages
+        |   |   Dashboard.jsx
+        |   |   Debug.jsx
+        |   |   DeliveryNotes.jsx
+        |   |   GoodsReceipts.jsx
+        |   |   Inventory.jsx
+        |   |   Login.jsx
+        |   |   Profile.jsx
+        |   |   Purchases.jsx
+        |   |   Register.jsx
+        |   |   Sales.jsx
+        |   |   Settings.jsx
+        |   |   Suppliers.jsx
+        |   |   TestData.jsx
+        |   |   
+        |   +---Accounting
+        |   |       BalanceSheet.jsx
+        |   |       ChartOfAccounts.jsx
+        |   |       index.jsx
+        |   |       JournalEntries.jsx
+        |   |       ProfitLoss.jsx
+        |   |       TrialBalance.jsx
+        |   |       
+        |   +---CreditNotes
+        |   |       CreditNotes.jsx
+        |   |       
+        |   +---CRM
+        |   |       Leads.jsx
+        |   |       Opportunities.jsx
+        |   |       
+        |   +---HR
+        |   |       Employees.jsx
+        |   |       LeaveRequests.jsx
+        |   |       LeaveTypes.jsx
+        |   |       
+        |   +---Invoicing
+        |   |       Invoices.jsx
+        |   |       
+        |   \---Manufacturing
+        |           BOM.jsx
+        |           WorkOrders.jsx
+        |           
+        +---services
+        |       api.js
+        |       
+        \---utils
+                exportCSV.js
+                
