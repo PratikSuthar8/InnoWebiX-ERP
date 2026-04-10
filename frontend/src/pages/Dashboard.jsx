@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { useAuth } from "../context/AuthContext";
 import api from "../services/api";
 import Layout from "../components/Layout";
-import { Package, TrendingUp, DollarSign, ShoppingCart } from "lucide-react";
+import { Package, TrendingUp, DollarSign } from "lucide-react";
 import {
 	Card,
 	CardContent,
@@ -11,9 +11,10 @@ import {
 	CardTitle,
 } from "../components/ui/Card";
 import { Button } from "../components/ui/Button";
+import { StatsCardSkeleton } from "../components/ui/skeletons/StatsCardSkeleton";
+import { ChartSkeleton } from "../components/ui/skeletons/ChartSkeleton";
+import { RecentSalesSkeleton } from "../components/ui/skeletons/RecentSalesSkeleton";
 import {
-	LineChart,
-	Line,
 	AreaChart,
 	Area,
 	BarChart,
@@ -57,8 +58,28 @@ function Dashboard() {
 	if (loading) {
 		return (
 			<Layout>
-				<div className="flex items-center justify-center h-96">
-					<div className="w-8 h-8 border-2 border-indigo-600 border-t-transparent rounded-full animate-spin" />
+				<div className="max-w-7xl mx-auto">
+					{/* Header Skeleton */}
+					<div className="mb-8">
+						<div className="h-8 bg-gray-200 dark:bg-gray-700 rounded w-48 mb-2 animate-pulse" />
+						<div className="h-4 bg-gray-200 dark:bg-gray-700 rounded w-64 animate-pulse" />
+					</div>
+
+					{/* Stats Cards Skeletons */}
+					<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+						{[1, 2, 3, 4].map((i) => (
+							<StatsCardSkeleton key={i} />
+						))}
+					</div>
+
+					{/* Charts Skeletons */}
+					<div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+						<ChartSkeleton />
+						<ChartSkeleton />
+					</div>
+
+					{/* Recent Sales Skeleton */}
+					<RecentSalesSkeleton />
 				</div>
 			</Layout>
 		);
@@ -95,7 +116,6 @@ function Dashboard() {
 		},
 	];
 
-	// Prepare chart data
 	const salesData = stats.monthlySales || [];
 	const purchasesData = stats.monthlyPurchases || [];
 
